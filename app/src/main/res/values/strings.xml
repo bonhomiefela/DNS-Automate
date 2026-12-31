@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">DNS Automate</string>
+    <string name="accessibility_service_label">DNS Automate App Monitor</string>
+    <string name="accessibility_service_description">Detects which app is in the foreground so DNS Automate can switch Private DNS according to your per-app rules. Does NOT read screen content, text, or keystrokes.</string>
+    <string name="qs_tile_label">DNS Automate</string>
+    <string name="vpn_notification_channel_name">DNS Automate VPN</string>
+    <string name="vpn_notification_channel_desc">Shows when the local per-app DNS tunnel is active.</string>
+    <string name="vpn_notification_title">DNS Automate VPN Active</string>
+    <string name="vpn_notification_stop">Stop</string>
+</resources>
